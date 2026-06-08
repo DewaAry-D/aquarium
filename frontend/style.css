@@ -1,0 +1,95 @@
+/* Menghilangkan margin bawaan browser dan scrollbar */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    
+    /* --- TAMBAHKAN KODE BACKGROUND INI --- */
+    background-image: url('bg-laut.png'); /* Nama file gambar Anda */
+    background-size: cover; /* Agar gambar memenuhi layar */
+    background-position: center; /* Agar gambar tetap di tengah */
+    background-repeat: no-repeat;
+    /* ------------------------------------- */
+    
+    background-color: #0a1e3f; /* Warna biru gelap sebagai cadangan jika gambar lambat dimuat */
+}
+
+/* Membuat form melayang di pojok kiri atas */
+#ui-container {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    z-index: 10; /* Memastikan UI berada di atas kanvas */
+    font-family: sans-serif;
+}
+
+#upload-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, button {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#status-message {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+
+/* Gaya untuk tombol buka/tutup form */
+#toggle-ui-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 20; /* Harus lebih tinggi dari kanvas dan ui-container */
+    background-color: #ff4757;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+}
+
+#toggle-ui-btn:hover {
+    background-color: #ff6b81;
+}
+
+/* Menggeser ui-container sedikit ke bawah agar tidak menabrak tombol toggle */
+#ui-container {
+    top: 70px; /* Aslinya 20px, kita turunkan ke 70px */
+    transition: opacity 0.3s ease, transform 0.3s ease; /* Animasi halus saat buka/tutup */
+}
+
+/* Class utilitas untuk menyembunyikan form */
+.hidden {
+    opacity: 0;
+    pointer-events: none; /* Agar elemen yang transparan tidak bisa diklik */
+    transform: translateY(-20px); /* Efek bergeser sedikit ke atas saat menghilang */
+}
