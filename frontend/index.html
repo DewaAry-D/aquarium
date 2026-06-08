@@ -7,17 +7,17 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <button id="toggle-ui-btn">Tutup Form ❌</button>
+    <button id="toggle-ui-btn">Tutup Form</button>
 
     <div id="ui-container">
-        <h2>🐟 Tambahkan Ikanmu!</h2>
+        <h2>Tambahkan Ikanmu!</h2>
         <form id="upload-form">
             <input type="text" id="creator_name" placeholder="Nama Anda (Kreator)" required>
             
             <select id="facing_direction" required>
-                <option value="right">Ikan Menghadap Kanan ➡️</option>
-                <option value="left">Ikan Menghadap Kiri ⬅️</option>
-                <option value="up">Ikan Menghadap Atas ⬆️</option>
+                <option value="right">Ikan Menghadap Kanan</option>
+                <option value="left">Ikan Menghadap Kiri</option>
+                <option value="up">Ikan Menghadap Atas</option>
             </select>
             
             <input type="file" id="fish_image" accept="image/*" required>
@@ -26,7 +26,7 @@
         <p id="status-message"></p>
     </div>
 
-    <script src="https://pixijs.download/release/pixi.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="http://localhost:3000/socket.io/socket.io.js"></script>
     <script src="app.js"></script>
 </body>

@@ -6,14 +6,12 @@ body, html {
     height: 100%;
     overflow: hidden;
     
-    /* --- TAMBAHKAN KODE BACKGROUND INI --- */
-    background-image: url('bg-laut.png'); /* Nama file gambar Anda */
-    background-size: cover; /* Agar gambar memenuhi layar */
-    background-position: center; /* Agar gambar tetap di tengah */
+    background-image: url('bg-laut.png');
+    background-size: cover;
+    background-position: center;
     background-repeat: no-repeat;
-    /* ------------------------------------- */
     
-    background-color: #0a1e3f; /* Warna biru gelap sebagai cadangan jika gambar lambat dimuat */
+    /* background-color: #0a1e3f; Warna biru gelap sebagai cadangan jika gambar lambat dimuat */
 }
 
 /* Membuat form melayang di pojok kiri atas */
